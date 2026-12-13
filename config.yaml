@@ -33,7 +33,7 @@ blocklist: [trump, biden, election, elections, senate, congress, war, killed, di
   suicide, lawsuit, sues, sued, arrested, fraud, scam, hack, hacked, breach, leaked, leak,
   rumor, rumour, layoffs, fired, stock, stocks, shares, ipo, bitcoin, crypto, nsfw, porn,
   cancer, vaccine, immigration, ban, uncensored, jailbreak, jailbroken, trading, crack,
-  cracked, exploit, malware, ransomware, refusals]
+  cracked, exploit, malware, ransomware, refusals, reportedly, allegedly, rumored, sources say]
 
 boost_keywords:
   explained: 0.3
