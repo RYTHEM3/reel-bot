@@ -1,0 +1,44 @@
+niche: "AI and tech explainers"
+kill_switch: false
+
+ideas_per_run: 5
+dedupe_days: 7
+google_trends_geo: US
+
+sources:
+  hackernews: true
+  hackernews_ai: true
+  github: false
+  google_trends: true
+  reddit: []
+
+hn_queries: [AI, LLM, GPU, open source model]
+
+source_weights:
+  hackernews: 1.0
+  reddit: 0.8
+  google_trends: 0.6
+  github: 0.4
+
+include_keywords: [ai, llm, gpt, chatgpt, openai, anthropic, claude, gemini, llama, mistral,
+  deepseek, nvidia, gpu, chip, chips, semiconductor, model, models, neural, transformer, agent,
+  agents, robot, robotics, quantum, open source, api, python, rust, cloud, browser, linux,
+  android, ios, apple, google, microsoft, meta, tesla, compiler, database, kernel, programming,
+  gpus, llms, robots, chatbot, chatbots, algorithm, algorithms]
+
+entities: [openai, anthropic, claude, gemini, chatgpt, gpt, llama, deepseek, mistral, nvidia,
+  apple, google, microsoft, meta, tesla, quantum, robot, chip]
+
+blocklist: [trump, biden, election, elections, senate, congress, war, killed, dies, died, death,
+  suicide, lawsuit, sues, sued, arrested, fraud, scam, hack, hacked, breach, leaked, leak,
+  rumor, rumour, layoffs, fired, stock, stocks, shares, ipo, bitcoin, crypto, nsfw, porn,
+  cancer, vaccine, immigration, ban, uncensored, jailbreak, jailbroken, trading, crack,
+  cracked, exploit, malware, ransomware, refusals]
+
+boost_keywords:
+  explained: 0.3
+  open source: 0.2
+  agent: 0.2
+  chip: 0.2
+  launch: 0.1
+  released: 0.1

@@ -1,0 +1,4 @@
+requests
+feedparser
+pyyaml
+psycopg[binary]
